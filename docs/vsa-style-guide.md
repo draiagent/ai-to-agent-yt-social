@@ -25,7 +25,7 @@
 | `3/6` | `cards/03_VSC-02_deconstruct_skill.jpg` | `skills/vsc-02-deconstruct/SKILL.md` |
 | `4/6` | `cards/04_VSC-03_social_copy_skill.jpg` | `skills/vsc-03-social-copy/SKILL.md` |
 | `5/6` | `cards/05_VSC-04_auditor_skill.jpg` | `skills/vsc-04-auditor/SKILL.md` |
-| `6/6` | `cards/06_chairman_perspectives_v1.1.jpg` | `skills/vsc-03-social-copy/SKILL.md` 第 4 段【陳董跨領域觀點】與四套方法 |
+| `6/6` | `cards/06_chairman_perspectives.jpg` | `skills/vsc-03-social-copy/SKILL.md` 第 4 段【陳董跨領域觀點】與四套方法 |
 
 ## 動態配圖張數（v1.2.0）
 依平台與資訊密度決定張數。專案圖卡固定為上表 6 張，貼文配圖從中挑選或另製。
