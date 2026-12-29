@@ -1,5 +1,17 @@
 # 版本紀錄
 
+## v1.2.0（2026-12-29）
+
+- 融合陳董四套 GitHub 思考與寫作方法，保留 v1.1.0 教練式寫作、完整署名與交接紀錄：
+  - `ai-to-agent-munger-latticework`（芒格多元思維）：`vsc-03-social-copy` 第 4 段改為獨立的【陳董跨領域觀點】，以邊際分析、產能與機會成本、逆向思維提出改判視角與待確認假設。
+  - `ai-to-agent-beginner-deep-learning-method`（新手小白深度學習法）：`vsc-02-deconstruct` 新增共識層與爭議邊界層；`vsc-03-social-copy` 結尾改為新情境遷移題，不預先給標準答案。
+  - `ai-to-agent-fgm-ad-copywriter`（Fact-Gap-Meaning）：`vsc-03-social-copy` 開頭用去形容詞事實切出缺口，結尾留言外之意。
+  - `ai-to-agent-textbook-check`（教材編輯六問）：`vsc-04-auditor` 紅線加入分層事實與六問可讀性檢查。
+- 跨頻道防呆：單面吹捧影片須標註「原片缺失／證據缺口」，不替原片補論證。
+- 配圖策略：`docs/vsa-style-guide.md` 新增依平台與資訊密度決定圖卡張數，【陳董跨領域觀點】可獨立成張。
+- 回歸案例新增 ONE BOY 與跨頻道「中興 5G 隨身 WiFi」，共 6 支。
+- 圖卡改為 6 張一套（`1/6`～`6/6`）：沿用原檔名更新 1/6、3/6～5/6 為新內容（1/6 節點改為新站名），2/6 只更新頁碼，新增 6/6 `06_chairman_perspectives.jpg`（陳董跨領域觀點 × 四大推理法）。
+
 ## v1.1.0（2026-12-29）
 
 - 預設採陳董教練式寫作，從痛點、證據與取捨帶到可驗證的行動。
