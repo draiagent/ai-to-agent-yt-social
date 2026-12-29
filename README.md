@@ -1,6 +1,14 @@
-# ai-to-agent-yt-social（YT-Social-Deconstructor MVP v1.0）
+# ai-to-agent-yt-social（YT-Social-Deconstructor MVP v1.1.0）
 
 以 **VAE（Visual Agent Engineering）** 四層架構（`VAD / VSA / VAC / VSC`）打造的 YouTube 長影片拆解與高互動社群貼文轉譯專案。將 30 至 90 分鐘長影片，透過嚴格「寫審分離」流程轉化為結構化教學拆解與可直接發布的五段式社群貼文。
+
+## v1.1.0｜陳董會先問哪個問題？
+
+「接了能增加營收」和「接了能多賺多少」中間，還差一張成本表。這一版讓寫手先找出讀者要做的決定，再用原片證據說明取捨，最後給一個可以驗證的行動。
+
+[寫作與工作方式](docs/author.md) · [急單五段貼文與退回示範](examples/coach.md)
+
+沿用 v1.0 的五張流程圖卡。署名、開場與審查細則以 v1.1.0 文字技能為準。主流程預設啟用，無須額外提示詞。
 
 ## VAE 四層架構總覽
 
@@ -73,4 +81,4 @@ ai-to-agent-yt-social/
 
 
 ---
-AI Coach 益力康陳董 x CGM Coach 血糖教練 | 2026 AI to Agent | 2027 AI to AGI Agent
+AI Coach 益力康陳董 × CGM Coach 血糖教練 | 2026 AI to Agent | 2027 AI to AGI Agent
