@@ -1,17 +1,14 @@
 # ai-to-agent-yt-social（YT-Social-Deconstructor MVP）
 
-<p align="center">
-  <a href="cards/01_VAC-01_workflow.jpg"><img src="cards/01_VAC-01_workflow.jpg" width="520" alt="VAC-01 長影片轉社群工作流"></a>
-</p>
-
 <table>
-<tr><th width="25%">VSC-01<br>逐字稿校對</th><th width="25%">VSC-02<br>七幕劇拆解</th><th width="25%">VSC-03<br>社群改寫</th><th width="25%">VSC-04<br>獨立審查</th></tr>
-<tr><td><a href="cards/02_VSC-01_transcript_skill.jpg"><img src="cards/02_VSC-01_transcript_skill.jpg" width="100%" alt="VSC-01 逐字稿校對"></a></td><td><a href="cards/03_VSC-02_deconstruct_skill.jpg"><img src="cards/03_VSC-02_deconstruct_skill.jpg" width="100%" alt="VSC-02 七幕劇拆解"></a></td><td><a href="cards/04_VSC-03_social_copy_skill.jpg"><img src="cards/04_VSC-03_social_copy_skill.jpg" width="100%" alt="VSC-03 社群改寫"></a></td><td><a href="cards/05_VSC-04_auditor_skill.jpg"><img src="cards/05_VSC-04_auditor_skill.jpg" width="100%" alt="VSC-04 獨立審查"></a></td></tr>
+<tr><th width="50%">1/6　VAC-01 長影片轉社群工作流</th><th width="50%">6/6　陳董跨領域觀點 × 四大推理法</th></tr>
+<tr><td><a href="cards/01_VAC-01_workflow.jpg"><img src="cards/01_VAC-01_workflow.jpg" width="100%" alt="VAC-01 長影片轉社群工作流"></a></td><td><a href="cards/06_chairman_perspectives.jpg"><img src="cards/06_chairman_perspectives.jpg" width="100%" alt="陳董跨領域觀點 × 四大推理法"></a></td></tr>
 </table>
 
-<p align="center">
-  <a href="cards/06_chairman_perspectives.jpg"><img src="cards/06_chairman_perspectives.jpg" width="520" alt="陳董跨領域觀點 × 四大推理法"></a>
-</p>
+<table>
+<tr><th width="25%">2/6　VSC-01<br>逐字稿校對</th><th width="25%">3/6　VSC-02<br>七幕劇拆解</th><th width="25%">4/6　VSC-03<br>社群改寫</th><th width="25%">5/6　VSC-04<br>獨立審查</th></tr>
+<tr><td><a href="cards/02_VSC-01_transcript_skill.jpg"><img src="cards/02_VSC-01_transcript_skill.jpg" width="100%" alt="VSC-01 逐字稿校對"></a></td><td><a href="cards/03_VSC-02_deconstruct_skill.jpg"><img src="cards/03_VSC-02_deconstruct_skill.jpg" width="100%" alt="VSC-02 七幕劇拆解"></a></td><td><a href="cards/04_VSC-03_social_copy_skill.jpg"><img src="cards/04_VSC-03_social_copy_skill.jpg" width="100%" alt="VSC-03 社群改寫"></a></td><td><a href="cards/05_VSC-04_auditor_skill.jpg"><img src="cards/05_VSC-04_auditor_skill.jpg" width="100%" alt="VSC-04 獨立審查"></a></td></tr>
+</table>
 
 點選圖卡可查看大圖 · [主流程操作說明](SKILL.md)
 
