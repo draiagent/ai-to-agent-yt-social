@@ -1,4 +1,4 @@
-# ai-to-agent-yt-social（YT-Social-Deconstructor MVP v1.1.0）
+# ai-to-agent-yt-social（YT-Social-Deconstructor MVP）
 
 <p align="center">
   <a href="cards/01_VAC-01_workflow.jpg"><img src="cards/01_VAC-01_workflow.jpg" width="520" alt="VAC-01 長影片轉社群工作流"></a>
