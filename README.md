@@ -62,6 +62,7 @@ ai-to-agent-yt-social/
 ├── SKILL.md                              # 主流程編排技能（yt-social / VAC-01）
 ├── docs/
 │   ├── author.md                         # 陳董寫作與工作方式、交接紀錄
+│   ├── release.md                        # v1.2.0 Release Notes
 │   ├── vad-architecture.md               # VAD 狀態機、七幕劇與四套方法論整合點
 │   └── vsa-style-guide.md                # VSA 視覺規範與動態配圖張數
 ├── skills/                               # 四個獨立原子技能（相容 Gemini / Codex / Antigravity）
@@ -95,7 +96,7 @@ ai-to-agent-yt-social/
 | 社群改寫 | [技能](skills/vsc-03-social-copy/SKILL.md) | [圖卡](cards/04_VSC-03_social_copy_skill.jpg) |
 | 獨立審查 | [技能](skills/vsc-04-auditor/SKILL.md) | [圖卡](cards/05_VSC-04_auditor_skill.jpg) |
 
-[架構](docs/vad-architecture.md) · [風格](docs/vsa-style-guide.md) · [回歸案例](examples/golden-set-notes.md) · [版本紀錄](CHANGELOG.md) · [參與方式](CONTRIBUTING.md) · [授權](LICENSE)
+[架構](docs/vad-architecture.md) · [風格](docs/vsa-style-guide.md) · [回歸案例](examples/golden-set-notes.md) · [版本紀錄](CHANGELOG.md) · [發布資料](docs/release.md) · [參與方式](CONTRIBUTING.md) · [授權](LICENSE)
 
 ### 日常觸發方式
 - **全流程（預設 FB 長文）**：`https://youtu.be/<影片ID>，yt-social`
