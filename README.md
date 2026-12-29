@@ -9,6 +9,10 @@
 <tr><td><a href="cards/02_VSC-01_transcript_skill.jpg"><img src="cards/02_VSC-01_transcript_skill.jpg" width="100%" alt="VSC-01 逐字稿校對"></a></td><td><a href="cards/03_VSC-02_deconstruct_skill.jpg"><img src="cards/03_VSC-02_deconstruct_skill.jpg" width="100%" alt="VSC-02 七幕劇拆解"></a></td><td><a href="cards/04_VSC-03_social_copy_skill.jpg"><img src="cards/04_VSC-03_social_copy_skill.jpg" width="100%" alt="VSC-03 社群改寫"></a></td><td><a href="cards/05_VSC-04_auditor_skill.jpg"><img src="cards/05_VSC-04_auditor_skill.jpg" width="100%" alt="VSC-04 獨立審查"></a></td></tr>
 </table>
 
+<p align="center">
+  <a href="cards/06_chairman_perspectives_v1.1.jpg"><img src="cards/06_chairman_perspectives_v1.1.jpg" width="520" alt="陳董跨領域觀點 × 四大推理法"></a>
+</p>
+
 點選圖卡可查看大圖 · [主流程操作說明](SKILL.md)
 
 以 **VAE（Visual Agent Engineering）** 四層架構（`VAD / VSA / VAC / VSC`）打造的 YouTube 長影片拆解與高互動社群貼文轉譯專案。將 30 至 90 分鐘長影片，透過嚴格「寫審分離」流程轉化為結構化教學拆解與可直接發布的五段式社群貼文。
@@ -30,7 +34,7 @@
 
 [寫作與工作方式](docs/author.md) · [急單五段貼文與退回示範](examples/coach.md)
 
-沿用 v1.0 的五張流程圖卡。署名、開場與審查細則以 v1.2.0 文字技能為準。主流程預設啟用，無須額外提示詞。
+圖卡更新為 6 張一套（`1/6`～`6/6`）：3/6～5/6 改為 v1.2.0 內容，新增 6/6【陳董跨領域觀點 × 四大推理法】。署名、開場與審查細則以 v1.2.0 文字技能為準。主流程預設啟用，無須額外提示詞。
 
 ## VAE 四層架構總覽
 
@@ -39,7 +43,7 @@
 | **VAD**（Visual Agent Design） | 角色邊界、狀態機拓撲、退回上限與人工閘門 | `docs/vad-architecture.md` |
 | **VSA**（Visual Style Agent） | 視覺風格規範，確保全系列圖卡 100% 一致 | `docs/vsa-style-guide.md` |
 | **VAC**（Visual Agent Card） | 端到端工作流主控圖卡與編排技能 | `SKILL.md`、`cards/01_VAC-01_workflow.jpg` |
-| **VSC**（Visual Skill Cards） | 四個單一職責、可獨立複用的原子技能與圖卡 | `skills/vsc-01~04/SKILL.md`、`cards/02~05_VSC-*.jpg` |
+| **VSC**（Visual Skill Cards） | 四個單一職責、可獨立複用的原子技能與圖卡 | `skills/vsc-01~04/SKILL.md`、`cards/02~05_VSC-*.jpg`、`cards/06_chairman_perspectives_v1.1.jpg` |
 
 ## 核心流程狀態機（VAC-01）
 
@@ -70,12 +74,13 @@ ai-to-agent-yt-social/
 │   ├── vsc-02-deconstruct/SKILL.md
 │   ├── vsc-03-social-copy/SKILL.md
 │   └── vsc-04-auditor/SKILL.md
-├── cards/                                # 5 張 2K 4:5 VSA 視覺圖卡（1/5 ~ 5/5）
+├── cards/                                # 6 張 2K 4:5 VSA 視覺圖卡（1/6 ~ 6/6）
 │   ├── 01_VAC-01_workflow.jpg
 │   ├── 02_VSC-01_transcript_skill.jpg
 │   ├── 03_VSC-02_deconstruct_skill.jpg
 │   ├── 04_VSC-03_social_copy_skill.jpg
-│   └── 05_VSC-04_auditor_skill.jpg
+│   ├── 05_VSC-04_auditor_skill.jpg
+│   └── 06_chairman_perspectives_v1.1.jpg # 陳董跨領域觀點 × 四大推理法
 └── examples/
     ├── coach.md                          # 急單五段貼文與退回示範
     └── golden-set-notes.md               # 6 支實測長影片基準對照集（含跨頻道壓力測試）
@@ -95,6 +100,7 @@ ai-to-agent-yt-social/
 | 七幕劇拆解 | [技能](skills/vsc-02-deconstruct/SKILL.md) | [圖卡](cards/03_VSC-02_deconstruct_skill.jpg) |
 | 社群改寫 | [技能](skills/vsc-03-social-copy/SKILL.md) | [圖卡](cards/04_VSC-03_social_copy_skill.jpg) |
 | 獨立審查 | [技能](skills/vsc-04-auditor/SKILL.md) | [圖卡](cards/05_VSC-04_auditor_skill.jpg) |
+| 陳董跨領域觀點 | [寫作規範](skills/vsc-03-social-copy/SKILL.md) | [圖卡](cards/06_chairman_perspectives_v1.1.jpg) |
 
 [架構](docs/vad-architecture.md) · [風格](docs/vsa-style-guide.md) · [回歸案例](examples/golden-set-notes.md) · [版本紀錄](CHANGELOG.md) · [發布資料](docs/release.md) · [參與方式](CONTRIBUTING.md) · [授權](LICENSE)
 
