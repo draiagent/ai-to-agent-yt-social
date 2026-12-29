@@ -1,4 +1,4 @@
-# VAD 系統架構與治理規格（MVP v1.1.0）
+# VAD 系統架構與治理規格（v1.2.0）
 
 ## 1. 角色與權限邊界（寫審分離）
 
@@ -37,3 +37,14 @@
 - 跨國正反對照組
 - 先破三迷思開局
 - 大企業數字轉小店帳本翻譯
+
+## 4. v1.2.0 四套 GitHub 推理方法整合點
+
+| 來源專案 | 核心機制 | 嵌入節點 |
+| :--- | :--- | :--- |
+| [ai-to-agent-munger-latticework](https://github.com/draiagent/ai-to-agent-munger-latticework) | 先立初判，再以邊際分析、產能與機會成本、逆向思維找出改判證據與待確認假設 | `VSC-03` 第 4 段【陳董跨領域觀點】 |
+| [ai-to-agent-beginner-deep-learning-method](https://github.com/draiagent/ai-to-agent-beginner-deep-learning-method) | 共識層與爭議邊界層；一次一題、新情境遷移驗收 | `VSC-02` 第 5 步、`VSC-03` 第 5 段 |
+| [ai-to-agent-fgm-ad-copywriter](https://github.com/draiagent/ai-to-agent-fgm-ad-copywriter) | Fact（去形容詞事實）→ Gap（切出缺口）→ Meaning（言外之意不硬塞） | `VSC-03` 第 1 段與第 5 段 |
+| [ai-to-agent-textbook-check](https://github.com/draiagent/ai-to-agent-textbook-check) | 必要嗎、接得上嗎、看得懂嗎、問題解決了嗎、回答標題嗎、前後一致嗎 | `VSC-04` 紅線 4 |
+
+單面吹捧或結構缺漏的影片，`VSC-02` 標註「原片缺失／證據缺口」，`VSC-03` 在第 3 段點破，`VSC-04` 紅線 2 與 3 核對是否分層。

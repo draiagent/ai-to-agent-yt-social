@@ -25,3 +25,14 @@
 | `3/5` | `cards/03_VSC-02_deconstruct_skill.jpg` | `skills/vsc-02-deconstruct/SKILL.md` |
 | `4/5` | `cards/04_VSC-03_social_copy_skill.jpg` | `skills/vsc-03-social-copy/SKILL.md` |
 | `5/5` | `cards/05_VSC-04_auditor_skill.jpg` | `skills/vsc-04-auditor/SKILL.md` |
+
+## 動態配圖張數（v1.2.0）
+依平台與資訊密度決定張數，現有五張流程圖卡維持不變。
+
+| 平台 | 建議張數 | 配置 |
+| :--- | :--- | :--- |
+| FB 長文 | 1～4 張 | 標準四宮格不遮擋；若加入【陳董跨領域觀點】卡，可替換一張教學圖維持 4 張，或擴為 5 張 |
+| Threads 串文 | 2～4 張 | 插在關鍵數據與雙面拆帳的樓層 |
+| IG 輪播／LinkedIn／教學簡報 | 5～8 張 | 建議五張組：封面衝突、商業雙面帳、七幕劇拆解、【陳董跨領域觀點】獨立卡、三題體檢與互動留白 |
+
+貼文配圖為選配，由 Human Gate 放行時決定，不影響審查判定。

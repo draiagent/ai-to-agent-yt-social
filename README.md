@@ -13,13 +13,24 @@
 
 以 **VAE（Visual Agent Engineering）** 四層架構（`VAD / VSA / VAC / VSC`）打造的 YouTube 長影片拆解與高互動社群貼文轉譯專案。將 30 至 90 分鐘長影片，透過嚴格「寫審分離」流程轉化為結構化教學拆解與可直接發布的五段式社群貼文。
 
-## v1.1.0｜陳董會先問哪個問題？
+## v1.2.0｜四套 GitHub 方法論融合
+
+在 v1.1.0 教練式寫作之上，把陳董的四套思考與檢查方法嵌入各站，強化拆解深度、個人跨領域觀點與結尾互動留白。
+
+| 來源專案 | 核心機制 | 嵌入節點 |
+| :--- | :--- | :--- |
+| [ai-to-agent-munger-latticework](https://github.com/draiagent/ai-to-agent-munger-latticework) | 邊際分析、產能與機會成本、逆向思維、改判證據與待確認假設 | `vsc-03-social-copy` 第 4 段【陳董跨領域觀點】 |
+| [ai-to-agent-beginner-deep-learning-method](https://github.com/draiagent/ai-to-agent-beginner-deep-learning-method) | 共識模型＋爭議邊界、新情境遷移驗收 | `vsc-02-deconstruct` 邊界層、`vsc-03-social-copy` 結尾留白 |
+| [ai-to-agent-fgm-ad-copywriter](https://github.com/draiagent/ai-to-agent-fgm-ad-copywriter) | Fact → Gap → Meaning | `vsc-03-social-copy` 開頭缺口與結尾餘韻 |
+| [ai-to-agent-textbook-check](https://github.com/draiagent/ai-to-agent-textbook-check) | 必要嗎、接得上嗎、看得懂嗎、問題解決了嗎、回答標題嗎、前後一致嗎 | `vsc-04-auditor` 紅線 4 |
+
+## 陳董會先問哪個問題？
 
 「接了能增加營收」和「接了能多賺多少」中間，還差一張成本表。這一版讓寫手先找出讀者要做的決定，再用原片證據說明取捨，最後給一個可以驗證的行動。
 
 [寫作與工作方式](docs/author.md) · [急單五段貼文與退回示範](examples/coach.md)
 
-沿用 v1.0 的五張流程圖卡。署名、開場與審查細則以 v1.1.0 文字技能為準。主流程預設啟用，無須額外提示詞。
+沿用 v1.0 的五張流程圖卡。署名、開場與審查細則以 v1.2.0 文字技能為準。主流程預設啟用，無須額外提示詞。
 
 ## VAE 四層架構總覽
 
@@ -34,9 +45,9 @@
 
 ```mermaid
 flowchart TD
-    S1["VSC-01 逐字稿校對 (寫手)"] --> S2["VSC-02 七幕劇拆解 (寫手)"]
-    S2 --> S3["VSC-03 五段式貼文 (寫手)"]
-    S3 --> S4["VSC-04 唯讀獨立審查 (隔離審查員)"]
+    S1["VSC-01 逐字稿校對 (寫手)"] --> S2["VSC-02 七幕劇與邊界拆解 (寫手)"]
+    S2 --> S3["VSC-03 FGM貼文＋陳董觀點＋留白 (寫手)"]
+    S3 --> S4["VSC-04 唯讀獨立審查＋六問 (隔離審查員)"]
     S4 -- "PASS" --> HG["Human Gate 人工裁決"]
     S4 -- "REVISE (retry < 2)" --> S3
     S4 -- "REVISE (滿 2 輪強制停止)" --> HG
@@ -47,10 +58,12 @@ flowchart TD
 ```text
 ai-to-agent-yt-social/
 ├── README.md
+├── CHANGELOG.md                          # 版本紀錄
 ├── SKILL.md                              # 主流程編排技能（yt-social / VAC-01）
 ├── docs/
-│   ├── vad-architecture.md               # VAD 狀態機、四大引擎、七幕劇與四大變體插件
-│   └── vsa-style-guide.md                # VSA 視覺設計系統規範
+│   ├── author.md                         # 陳董寫作與工作方式、交接紀錄
+│   ├── vad-architecture.md               # VAD 狀態機、七幕劇與四套方法論整合點
+│   └── vsa-style-guide.md                # VSA 視覺規範與動態配圖張數
 ├── skills/                               # 四個獨立原子技能（相容 Gemini / Codex / Antigravity）
 │   ├── vsc-01-transcript/SKILL.md
 │   ├── vsc-02-deconstruct/SKILL.md
@@ -63,7 +76,8 @@ ai-to-agent-yt-social/
 │   ├── 04_VSC-03_social_copy_skill.jpg
 │   └── 05_VSC-04_auditor_skill.jpg
 └── examples/
-    └── golden-set-notes.md               # 4 支實測長影片基準對照集
+    ├── coach.md                          # 急單五段貼文與退回示範
+    └── golden-set-notes.md               # 6 支實測長影片基準對照集（含跨頻道壓力測試）
 ```
 
 ## 快速上手
@@ -72,7 +86,7 @@ ai-to-agent-yt-social/
 
 **示範指令**　請用 yt-social 將我附的訪談逐字稿改寫成 Threads 串文，保留原片時間碼供核對。
 
-預期收到七幕拆解、五段貼文及四項審查結果。通過後由本人決定是否發文。兩次重修仍未通過時，保留退回原因並交人工裁決。
+預期收到七幕拆解（含共識與爭議邊界）、含【陳董跨領域觀點】的五段貼文及四項審查結果。通過後由本人決定是否發文。兩次重修仍未通過時，保留退回原因並交人工裁決。
 
 | 工作 | 操作文件 | 視覺指引 |
 |---|---|---|
