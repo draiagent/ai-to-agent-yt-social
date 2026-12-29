@@ -1,5 +1,16 @@
 # ai-to-agent-yt-social（YT-Social-Deconstructor MVP v1.1.0）
 
+<p align="center">
+  <a href="cards/01_VAC-01_workflow.jpg"><img src="cards/01_VAC-01_workflow.jpg" width="520" alt="VAC-01 長影片轉社群工作流"></a>
+</p>
+
+<table>
+<tr><th width="25%">VSC-01<br>逐字稿校對</th><th width="25%">VSC-02<br>七幕劇拆解</th><th width="25%">VSC-03<br>社群改寫</th><th width="25%">VSC-04<br>獨立審查</th></tr>
+<tr><td><a href="cards/02_VSC-01_transcript_skill.jpg"><img src="cards/02_VSC-01_transcript_skill.jpg" width="100%" alt="VSC-01 逐字稿校對"></a></td><td><a href="cards/03_VSC-02_deconstruct_skill.jpg"><img src="cards/03_VSC-02_deconstruct_skill.jpg" width="100%" alt="VSC-02 七幕劇拆解"></a></td><td><a href="cards/04_VSC-03_social_copy_skill.jpg"><img src="cards/04_VSC-03_social_copy_skill.jpg" width="100%" alt="VSC-03 社群改寫"></a></td><td><a href="cards/05_VSC-04_auditor_skill.jpg"><img src="cards/05_VSC-04_auditor_skill.jpg" width="100%" alt="VSC-04 獨立審查"></a></td></tr>
+</table>
+
+點選圖卡可查看大圖 · [主流程操作說明](SKILL.md)
+
 以 **VAE（Visual Agent Engineering）** 四層架構（`VAD / VSA / VAC / VSC`）打造的 YouTube 長影片拆解與高互動社群貼文轉譯專案。將 30 至 90 分鐘長影片，透過嚴格「寫審分離」流程轉化為結構化教學拆解與可直接發布的五段式社群貼文。
 
 ## v1.1.0｜陳董會先問哪個問題？
@@ -30,8 +41,6 @@ flowchart TD
     S4 -- "REVISE (retry < 2)" --> S3
     S4 -- "REVISE (滿 2 輪強制停止)" --> HG
 ```
-
-![VAC-01 長影片轉社群工作流](./cards/01_VAC-01_workflow.jpg)
 
 ## 專案目錄結構
 
