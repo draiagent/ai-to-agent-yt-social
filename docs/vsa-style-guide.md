@@ -1,0 +1,27 @@
+# VSA 視覺風格規範（Visual Style Agent）
+
+本文件鎖定 `YT-Social-Deconstructor` 全系列圖卡（`1/5`～`5/5`）之視覺系統，確保新增或迭代任何圖卡時維持 100% 風格一致性。
+
+## 版面與畫質規格
+- **畫幅比例**：`4:5` 直式（適用簡報、FB/IG 輪播與行動裝置閱讀）
+- **解析度**：`2K`（`1817 × 2272 px`）
+- **背景色調**：暖奶油米白漸層（Warm Cream / Ivory Gradient）
+- **主體美學**：柔和粉藍與暖橘配色之 3D 等距黏土微縮場景（3D Isometric Clay Diorama），搭配 AI 機器人、益力康陳董與寶貝熊吉祥物
+
+## 固定組件位置
+1. **頂部置中膠囊**：`益力康生技永續智能研究院`
+2. **右上角品牌標誌**：`EC EASY CURE` 黃綠去背 Logo（原檔比例不變形）
+3. **主標題**：深海藍與暖橘立體字，格式統一為 `VAC-01 ...` 與 `VSC-0X ... Skill`（禁止混用 `SOP`）
+4. **副標題膠囊**：`<< AI to Agent · Agent Do It >>`
+5. **底部四張等寬小卡**：提煉該張圖卡的四項核心規則或紅線
+6. **深海藍頁尾條**：`AI Coach 益力康陳董 × CGM Coach 血糖教練 | 2026 AI to Agent | 2027 AI to AGI Agent`
+7. **右下角頁碼膠囊**：圓角深色標籤顯示 `1/5` 至 `5/5`
+
+## 圖卡清單對照
+| 頁碼 | 檔名 | 對應技能 |
+| :--- | :--- | :--- |
+| `1/5` | `cards/01_VAC-01_workflow.jpg` | `SKILL.md`（`yt-social`） |
+| `2/5` | `cards/02_VSC-01_transcript_skill.jpg` | `skills/vsc-01-transcript/SKILL.md` |
+| `3/5` | `cards/03_VSC-02_deconstruct_skill.jpg` | `skills/vsc-02-deconstruct/SKILL.md` |
+| `4/5` | `cards/04_VSC-03_social_copy_skill.jpg` | `skills/vsc-03-social-copy/SKILL.md` |
+| `5/5` | `cards/05_VSC-04_auditor_skill.jpg` | `skills/vsc-04-auditor/SKILL.md` |
